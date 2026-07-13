@@ -70,7 +70,7 @@ html {
 
 body {
     font-family: var(--font-system);
-    font-size: 1.0625rem;  /* 17px base */
+    font-size: 1.125rem;  /* 18px base */
     line-height: 1.6;
     color: var(--color-text-primary);
     background-color: var(--color-background);
@@ -224,7 +224,7 @@ a:focus-visible {
 }
 
 .hero-location {
-    margin-bottom: var(--space-lg);
+    margin-bottom: 1.25rem;
 }
 
 .location-badge {
@@ -319,7 +319,7 @@ a:focus-visible {
 }
 
 .experience-summary {
-    font-size: 1.0625rem;
+    font-size: 1.125rem;
     line-height: 1.7;
     color: var(--color-text-secondary);
     margin-bottom: var(--space-lg);
@@ -377,20 +377,46 @@ a:focus-visible {
 /* Credentials */
 .credentials-grid {
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
-    gap: var(--space-lg);
+    grid-template-columns: 1fr;
+    gap: var(--space-md);
+}
+
+@media (min-width: 768px) {
+    .credentials-grid {
+        grid-template-columns: 1fr 1fr;
+    }
 }
 
 .credential-card {
     text-align: center;
     padding: var(--space-lg);
+    border: 1px solid var(--color-border);
+    border-radius: var(--border-radius);
+    background: var(--color-surface);
+    position: relative;
+}
+
+.credential-card::before {
+    content: "";
+    display: block;
+    width: 2.5rem;
+    height: 2px;
+    background: var(--color-accent);
+    margin: 0 auto var(--space-md);
 }
 
 .credential-card h3 {
-    font-size: 1.125rem;
-    font-weight: 500;
+    font-size: 1.0625rem;
+    font-weight: 600;
     color: var(--color-text-primary);
-    line-height: 1.5;
+    line-height: 1.4;
+    margin-bottom: 0.25rem;
+}
+
+.credential-status {
+    font-size: 0.875rem;
+    color: var(--color-accent);
+    font-weight: 500;
 }
 
 /* Education */
@@ -531,8 +557,18 @@ a:focus-visible {
     }
     
     .hero-photo {
-        width: 140px;
-        height: 140px;
+        width: 150px;
+        height: 150px;
+    }
+    
+    .hero-text {
+        display: flex;
+        flex-direction: column;
+        margin-top: -0.5rem;
+    }
+    
+    .hero-location {
+        margin-bottom: 1.25rem;
     }
     
     .experience-meta {
