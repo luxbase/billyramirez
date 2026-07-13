@@ -116,40 +116,23 @@ To use a custom domain like `billyramirez.com`:
 
 ## ✏️ Customization
 
-### Update Contact Information
+### Contact Information
 
-Edit `index.html` and replace placeholder links:
+Contact information is already configured:
+- Phone: (502) 235-2814
+- Email: billyrmrz@gmail.com
 
-```html
-<!-- Find and update these lines -->
-<a href="tel:+1234567890">Phone</a>
-<a href="mailto:billy.ramirez@example.com">Email</a>
-<a href="https://linkedin.com/in/billyramirez">LinkedIn</a>
-```
+To update, edit `index.html` and search for these values in both the hero and contact sections.
 
-### Add Professional Photo
+### Professional Photo
 
-1. Save your professional headshot as `assets/images/profile.jpg` (or `.png`)
-2. In `index.html`, replace the photo placeholder:
+Professional photo is already integrated at `assets/images/billy.jpg` with:
+- Circular crop with accent border
+- 110px on mobile, 140px on desktop
+- Optimized to 25KB
+- Descriptive alt text included
 
-```html
-<!-- Replace the photo-placeholder div with -->
-<div class="hero-image fade-in">
-    <img src="assets/images/profile.jpg" alt="Guillermo Billy Ramirez" />
-</div>
-```
-
-3. Add this CSS to `styles.css`:
-
-```css
-.hero-image img {
-    width: 280px;
-    height: 280px;
-    border-radius: 50%;
-    object-fit: cover;
-    box-shadow: 0 8px 24px var(--color-shadow);
-}
-```
+The OpenGraph social sharing image is also generated at `assets/images/og-image.jpg`.
 
 ### Update SEO Metadata
 
