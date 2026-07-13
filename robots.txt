@@ -1,0 +1,10 @@
+# robots.txt for Guillermo Billy Ramirez Portfolio
+
+User-agent: *
+Allow: /
+
+# Sitemap location
+Sitemap: https://billyramirez.github.io/sitemap.xml
+
+# Crawl delay (optional, in seconds)
+Crawl-delay: 1
